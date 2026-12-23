@@ -45,7 +45,7 @@ Redline TV is the HIIT and interval timer Redline, made for Android TV and Googl
 - **A row on the home screen:** Your favourites and today's plan session on the Android TV home screen, where the TV allows it.
 - **Dark and light:** A sun and moon on Home to switch, plus Graphite, AMOLED black, Midnight blue and Light.
 - **Light on small sticks:** Animations go lighter by themselves on low-memory TV sticks.
-- **Update check:** Once a day against the signed torusapps.com catalogue. It shows a code to the page and never installs anything itself.
+- **Update check:** When the app opens (at most once an hour) against the signed torusapps.com catalogue. Nothing about you is sent.
 
 ## Download the Redline TV APK
 
@@ -54,6 +54,7 @@ Redline TV is the HIIT and interval timer Redline, made for Android TV and Googl
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/redlinetv/releases).
 - **Needs:** Android 10 or later. **Works on:** Android TV and Google TV.
 - **On your phone:** [Redline](https://torusapps.com/redline/) 1.0.3 or later links with Redline TV.
+- **Update box:** When a new version is out on torusapps.com, a box offers Update now or Later. Update now downloads it, checks it is genuine and installs it; Later asks again the next time the app is opened.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
 ## Privacy
