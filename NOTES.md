@@ -1,8 +1,8 @@
-**Redline TV 1.0.1**: fixes for the timer, plans and phone remote.
+Redline TV 1.0.2: the app now updates itself.
 
-- **Workouts**: ending early returns cleanly, manual blocks respect pause, and plans only move on for the right workout. Profile prompts also show when you come back to the app
-- **Timer controls**: skipping while paused, extra time, skipping the get-ready and phone countdowns all keep the right state
-- **Phone remote**: commands reach the running workout and report errors. A failed save keeps your edit so you can try again
-- **Small fixes**: long workout previews, screen reader labels, back in the editor, seven-minute circuit totals, control hints and duplicate home-row entries
+- Redline TV now updates itself. When a new version is out on torusapps.com, a box offers Update now and Later, and the banner on Home has an Update now button.
+- Update now downloads the new version from torusapps.com, checks it is genuine and installs it. Your workouts, plans and history stay.
+- Later asks again the next time the app is opened. The box never appears during a workout.
+- With Look for updates on, the app now checks each time it is opened (at most once an hour). The first update asks you to allow Redline TV to install apps.
 
-On the TV, type torusapps.com/tv into a browser or downloader app, or install it from Torus Apps.
+Installs over the earlier version and keeps everything.
