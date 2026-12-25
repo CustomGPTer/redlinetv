@@ -46,6 +46,7 @@ Redline TV is the HIIT and interval timer Redline, made for Android TV and Googl
 - **Dark and light:** A sun and moon on Home to switch, plus Graphite, AMOLED black, Midnight blue and Light.
 - **Light on small sticks:** Animations go lighter by themselves on low-memory TV sticks.
 - **Update check:** When the app opens (at most once an hour) against the signed torusapps.com catalogue. Nothing about you is sent.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your TV, or pick one in Settings > Look > Language.
 
 ## Download the Redline TV APK
 
